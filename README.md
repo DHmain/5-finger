@@ -40,8 +40,8 @@ See [TODO.md](TODO.md) for dated tasks, dependencies and acceptance criteria. On
 
 
 References
-Paper 01. Design and Control of a Tendon-Driven Robotic Finger Based on Grasping Task Analysis (2024)
-Paper 02. Friction Estimation for Tendon-Driven Robotic Hands (2021)
-Paper 03. BRL/Pisa/IIT SoftHand: A Low-Cost, 3D-Printed, Underactuated, Tendon-Driven Hand (2022)
-Paper 04. Friction Compensation Techniques for Tendon-Driven Robotic Hands
-Paper 05. Tactile SoftHand-A (2025)
+- Paper 01. Design and Control of a Tendon-Driven Robotic Finger Based on Grasping Task Analysis (2024)
+- Paper 02. Friction Estimation for Tendon-Driven Robotic Hands (2021)
+- Paper 03. BRL/Pisa/IIT SoftHand: A Low-Cost, 3D-Printed, Underactuated, Tendon-Driven Hand (2022)
+- Paper 04. Friction Compensation Techniques for Tendon-Driven Robotic Hands
+- Paper 05. Tactile SoftHand-A (2025)
